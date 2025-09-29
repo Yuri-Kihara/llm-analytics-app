@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/top.css') }}">
+    <title>llm-analitics-app</title>
+</head>
+
+<body>
+  <nav class="guide-bar">
+    <ul>
+      <li><a href="{{ url_for('guide') }}">ページガイド</a></li>
+    </ul>
+
+  </nav>
+    <div class="header">
+        <h1>分娩データの分析と傾向</h1>
+    </div>
+  <main class="hero">
+    <div class="description">
+        <p>当院での記録を分析し、分娩の傾向について知ることができます。
+        <br>「文献を見る」では、調べたいトピックについての学術論文の知見を得ることができます。
+        <br>リスク・背景因子の把握、院内での対策や対応フロー作成の際などにお役立てください。
+        </p>
+    </div>
+    <div class="search-btn">
+        <button 
+        class="btn btn-deliver-data" 
+        type="button" 
+        data-href="{{url_for('llm_page')}}">
+        分娩傾向を見る</button>
+
+        <button 
+        class="btn btn-read-paper" 
+        type="button"
+        data-href="{{url_for('rag_page')}}">
+        文献を見る</button>
+    </div>
+  </main>
+
+    <script>
+        document.querySelector(".btn-deliver-data")
+          .addEventListener("click", () => {
+            window.location.href = "/llm";
+          })
+        document.querySelector(".btn-read-paper")
+          .addEventListener("click", () => {
+            window.location.href = "/rag";
+          })
+    </script>
+
+</body>
+<footer></footer>
+
+</html>

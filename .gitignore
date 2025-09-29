@@ -1,0 +1,22 @@
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# 仮想環境
+.venv/
+.env
+
+# データベースやダミーデータ
+*.db
+/tmp/
+chroma/
+db/
+
+# Google Cloud SDK / 認証情報
+google-cloud-sdk/
+
+# Docker関連で不要なもの
+*.log
+
+# 環境変数
+.env

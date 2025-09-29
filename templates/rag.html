@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/rag.css')}}" />
+  <title>rag_response</title>
+</head>
+<body>
+  <div class="back-to-top">
+    <a href="/" class="btn btn-back">⇦ TOPへ戻る</a>
+  </div>
+
+  <div class="wrap">
+    <h1>キーワード 検索</h1>
+    <p>調べたいキーワードや用語を入力すると、内容に関する文献ベースの解説を取得できます。
+      <br>診療上の診断ではありません。気になる場合には出典の文献をご確認ください。
+    </p>
+    <div class="row">
+      <input id="ragInput" type="text" placeholder="例：分娩後出血のリスク因子は？" />
+      <button id="ragBtn" class="btn btn-seach">検索</button>
+      <div id="loading" class="spinner" style="display:none"></div>
+    </div>
+  
+    <div id="ragStatus" class="muted"></div>
+    <div id="ragAnswer" class="card" style="display:none"></div>
+    <button id="ragClose" class="btn mt-5" style="display:none;">閉じる</button>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='js/rag.js') }}"></script>
+</body>
+</html>

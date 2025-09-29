@@ -1,0 +1,22 @@
+Flask>=3.0
+gunicorn>=22.0
+flask-cors>=4.0
+
+#LangChain
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.2.0
+langchain-chroma
+
+# VectorDB
+chromadb>=0.5.0
+
+# statistics
+pandas>=2.0
+statsmodels>=0.14
+
+#others
+python-dotenv>=1.0
+openai>=1.40
+requests>=2.31
+pypdf>=4.0

@@ -1,0 +1,71 @@
+body {
+    background-color: blanchedalmond;
+    font-family: Yu Gothic Rounded;
+    font-weight: 700;
+    color: #2e1a1a;
+    margin: 0;
+}
+.btn {
+    border-radius: 15px;
+    background-color: #f784bc;
+    box-shadow: 5px 5px 10px gray;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: white;
+    font-family: Yu Gothic Rounded;
+    font-weight: 700;
+    font-size: 15px;
+}
+.btn:hover {
+    background-color: #e6aab9;
+}
+.btn:active {
+    background-color: #e6aab9;
+}
+#ragAnswer {
+    white-space: pre-wrap;
+}
+#ragAnswer, .card {
+    text-align: left;
+}
+.card {
+    border-radius: 20px;
+    background-color:rgb(246, 244, 242);
+    border: 2px solid rgb(125, 99, 81);
+    padding: 10px 10px;
+    margin-top: 15px;
+    white-space:pre-wrap
+}
+.row input {
+    padding: 5px 5px;
+    border-radius: 10px;
+    width: 80%;
+    height: 40px;
+    background-color:rgb(246, 244, 242);
+    border: 2px solid rgb(125, 99, 81);
+}
+.row button {
+    border-radius: 15px;
+    background-color: #f784bc;
+    box-shadow: 5px 5px 10px gray;
+    cursor: pointer;
+    color: white;
+}
+.muted {
+    color: #666;
+    font-size: 12px;
+    margin-top:5px;
+    font-family: Yu Gothic Rounded;
+}
+.back-to-top {
+    margin: 35px 0px 10px 35px;
+}
+.wrap {
+    display: block;
+    margin: 32px auto 0;
+    padding: 0 16px;
+    text-align: center;
+}
